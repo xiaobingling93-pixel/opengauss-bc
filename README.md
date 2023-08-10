@@ -23,13 +23,14 @@ openGauss开源社区品牌委员会（Branding Committee，简称UC）是openGa
 * 梁冰        华为技术有限公司                       <liangbing11@huawei.com>      # 主席
 * 黄元霞      成都虚谷伟业科技有限公司               <huangyuanxia@xugudb.com>    # 委员
 * 茆亚明      天津神舟通用数据技术有限公司           <maoyaming@shentongdata.com> # 委员
-* 孟震        中国移动通信集团有限公司              <mengzhen@chinamobile.com>   # 委员
+* 赵晓敏        中国移动通信集团有限公司              <zhaoxiaomin@chinamobile.com>   # 委员
 * 王丹      北京超图软件股份有限公司                <wangdan@supermap.com>       # 委员
 * 王潇      云和恩墨(北京)信息技术有限公司          <xiao.wang@enmotech.com>     # 委员
 * 曾荣    超聚变数字技术有限公司                  <linda.zeng@xfusion.com>       # 委员
-* 詹巍    北京海量数据技术股份有限公司                <zhanwei@vastdata.com.cn>  # 委员
+* 王铭玥  北京海量数据技术股份有限公司                <wangmy@vastdata.com.cn>  # 委员
 * 张文召    中国联合网络通信集团有限公司              <zhangwz95@chinaunicom.cn>       # 委员
 * 张勇   清华大学                                   <zhangyong05@tsinghua.edu.cn>  # 委员
+* 王薇   天津南大通用数据技术股份有限公司              <wangwei1@gbase.cn>  # 委员
 
 轮席主席制：
 
